@@ -9,7 +9,8 @@
 ![教程篇数](https://img.shields.io/badge/教程-7%20篇-2ea44f)&nbsp;
 ![形式](https://img.shields.io/badge/形式-框架型%20Playbook-blue)&nbsp;
 ![流程图](https://img.shields.io/badge/Mermaid%20流程图-18%20张-8250df)&nbsp;
-![周期](https://img.shields.io/badge/规划周期-180%20天-orange)
+![周期](https://img.shields.io/badge/规划周期-180%20天-orange)&nbsp;
+[![SEO×GEO 服务](https://img.shields.io/badge/SEO%C3%97GEO-站点改造服务-f59e0b)](SERVICES.md)
 
 </div>
 
@@ -68,15 +69,25 @@ flowchart LR
 | **验证 ≠ 盈利** | 一个阶段通过只说明可以进入下一阶段验证，不说明项目已经赚钱 |
 | **时间 ≠ 晋级** | Day 151 到了但没有真实询盘，就继续做 B2B 验证，不要硬着头皮注册 Amazon 卖家账号 |
 
+## 💼 SEO × GEO 站点改造服务
+
+除了教程，我也提供**搜索流量改造与 AI 引用优化**服务：
+
+- **SEO**：三次真实站点改造，医疗存量站 90 天 270 万次曝光，可复制的改造七步
+- **GEO**：四个站点十六个月数据，医疗科普站 78.6 万次 AI 摘要曝光、工业资料站 341.3K 次 Copilot 引用
+- 只报能被后台截图验证的数，不承诺「X 个词进首页」
+
+👉 详细案例数据、方法与合作方式见 **[SERVICES.md](SERVICES.md)**
+
 ## 💬 交流与答疑
 
 <div align="center">
 
 <img src="images/wechat-qrcode.png" alt="微信二维码" width="240"/>
 
-**扫码添加微信，添加时请备注「跨境独立站」**
+**扫码添加微信，添加时请备注来意：「跨境独立站」「SEO」或「GEO」**
 
-不备注可能无法通过验证；通过后可交流选品、建站、联盟与外贸落地问题。
+不备注可能无法通过验证；通过后可交流选品、建站、联盟与外贸落地问题，以及站点收录、AI 引用改造的评估。
 
 </div>
 
@@ -85,6 +96,7 @@ flowchart LR
 ```
 .
 ├── README.md                          # 本文件
+├── SERVICES.md                        # SEO × GEO 站点改造服务介绍与案例
 ├── 00-总纲-路线阶段门与第一批成果快照.md
 ├── 01-阶段一-选品与建站.md
 ├── 02-阶段二-内容系统与联盟验证.md
@@ -92,6 +104,9 @@ flowchart LR
 ├── 04-阶段四-B2B询盘承接.md
 ├── 05-阶段五-外贸合作与模式选择.md
 ├── 06-通用篇-数据体系与周运营SOP.md
+├── services/
+│   ├── seo-fig1..7.png                # SEO 案例后台原图（GSC）
+│   └── geo-fig1..5.png                # GEO 案例后台原图（GSC 生成式 AI / Bing 引用）
 └── images/
     ├── wechat-qrcode.png              # 微信二维码
     └── case-*.png/jpg                 # 总纲引用的后台界面截图
