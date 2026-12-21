@@ -70,6 +70,7 @@ The phrases on the arrows are the **evidence** required to advance — not calen
 | 06 | [Cross-cutting — data system and weekly ops SOP](06-data-system-and-weekly-ops-sop.md) | All stages | How to record data, how the week runs |
 | 07 | [Cross-cutting — payments, withdrawals, and funds compliance](07-payments-withdrawals-and-fx-compliance.md) | All stages | How money legally returns to you |
 | 08 | [Cross-cutting — tax and overseas affiliate platforms](08-tax-and-overseas-affiliate-platforms.md) | All stages | Which taxes apply, where affiliate income comes from |
+| Skill | [content-quality-check — content quality audit](../skills/content-quality-check/SKILL.md) | Tool | Evidence-based pre-publish QA and keep/prune decisions |
 | — | [Roadmap — repo & learning roadmap](ROADMAP.md) | Global | Both roadmaps: repo plan + 180-day learner map |
 
 Each part stands alone; start with 00.
@@ -134,6 +135,8 @@ Requests without a note may not be accepted; once connected we can discuss produ
 │   ├── 07-payments-withdrawals-and-fx-compliance.md
 │   ├── 08-tax-and-overseas-affiliate-platforms.md
 │   └── ROADMAP.md                     #   English roadmap
+├── skills/
+│   └── content-quality-check/         # content quality audit skill (10-area checklist + decision guide)
 ├── services/                          # SEO/GEO case screenshots (shared)
 └── images/                            # WeChat QR + result snapshots (shared)
 ```
