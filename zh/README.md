@@ -70,6 +70,7 @@ flowchart LR
 | 06 | [通用篇——数据体系与周运营 SOP](06-data-system-and-weekly-ops-sop.md) | 全程 | 数据怎么记、每周怎么跑 |
 | 07 | [通用篇——收款、提款与资金合规](07-payments-withdrawals-and-fx-compliance.md) | 全程 | 钱怎么合法回到自己手里 |
 | 08 | [通用篇——税务与海外联盟平台](08-tax-and-overseas-affiliate-platforms.md) | 全程 | 税怎么面对、联盟收入从哪来 |
+| 09 | [通用篇——外贸全流程履约手册（15 章分版）](09-trade-manual/00-overview.md) | 全程 | 一张订单从开发客户到退税收款的 15 步，每步独立成章 |
 | Skill | [content-quality-check——内容质量审计](../skills/content-quality-check/SKILL.md) | 工具 | 页面发布前的证据导向质检与删留决策 |
 
 每篇独立可读，建议从 00 总纲开始。
@@ -117,6 +118,7 @@ flowchart LR
 ├── 06-data-system-and-weekly-ops-sop.md
 │   ├── 07-payments-withdrawals-and-fx-compliance.md
 │   ├── 08-tax-and-overseas-affiliate-platforms.md
+│   ├── 09-trade-manual/               # 外贸履约手册分章版（00 总览 + 01–15 章）
 ├── services/
 │   ├── seo-fig1..7.png                # SEO 案例后台原图（GSC）
 │   └── geo-fig1..5.png                # GEO 案例后台原图（GSC 生成式 AI / Bing 引用）
