@@ -13,12 +13,14 @@
 | 篇号 | 文件 | 覆盖阶段 | 核心问题 |
 |---|---|---|---|
 | 00 | 本篇 | 总纲 | 路线、阶段门、180 天施工总表、第一批成果快照 |
-| 01 | `01-阶段一-选品与建站.md` | Day 1–7 | 选什么、怎么把站搭起来 |
-| 02 | `02-阶段二-内容系统与联盟验证.md` | Day 8–90 | 内容怎么来、怎么验证有生意 |
-| 03 | `03-阶段三-供应链与利润模型.md` | Day 91–120 | 找谁供货、算不算得过账 |
-| 04 | `04-阶段四-B2B询盘承接.md` | Day 121–150 | 企业客户来了怎么接 |
-| 05 | `05-阶段五-外贸合作与模式选择.md` | Day 151–180 | 合作怎么签、走哪条商业模式 |
-| 06 | `06-通用篇-数据体系与周运营SOP.md` | 全程 | 数据怎么记、每周怎么跑 |
+| 01 | `01-stage1-product-selection-and-site.md` | Day 1–7 | 选什么、怎么把站搭起来 |
+| 02 | `02-stage2-content-system-and-affiliate-validation.md` | Day 8–90 | 内容怎么来、怎么验证有生意 |
+| 03 | `03-stage3-supply-chain-and-profit-model.md` | Day 91–120 | 找谁供货、算不算得过账 |
+| 04 | `04-stage4-b2b-inquiry-handling.md` | Day 121–150 | 企业客户来了怎么接 |
+| 05 | `05-stage5-trade-cooperation-and-model-choice.md` | Day 151–180 | 合作怎么签、走哪条商业模式 |
+| 06 | `06-data-system-and-weekly-ops-sop.md` | 全程 | 数据怎么记、每周怎么跑 |
+| 07 | `07-payments-withdrawals-and-fx-compliance.md` | 全程 | 收款、提款与资金合规 |
+| 08 | `08-tax-and-overseas-affiliate-platforms.md` | 全程 | 税务与海外联盟平台 |
 
 读这套教程时守住三条底线：
 
@@ -83,31 +85,31 @@ flowchart TB
 
 **图 0-3　case-03**
 
-![case-03](images/case-03.png)
+![case-03](../images/case-03.png)
 
 **图 0-4　case-04**
 
-![case-04](images/case-04.png)
+![case-04](../images/case-04.png)
 
 **图 0-5　case-05**
 
-![case-05](images/case-05.png)
+![case-05](../images/case-05.png)
 
 **图 0-6　case-06**
 
-![case-06](images/case-06.png)
+![case-06](../images/case-06.png)
 
 **图 0-7　case-07**
 
-![case-07](images/case-07.png)
+![case-07](../images/case-07.png)
 
 **图 0-8　case-08**
 
-![case-08](images/case-08.jpg)
+![case-08](../images/case-08.jpg)
 
 **图 0-9　case-11**
 
-![case-11](images/case-11.png)
+![case-11](../images/case-11.png)
 
 ---
 
@@ -207,4 +209,4 @@ flowchart LR
 
 这份框架把「不要着急」落成了三个具体机制：时间只排先后不决定晋级；每个阶段有证据门；AI 做重复劳动，人做事实确认和商业判断。一个人真正的起点不是仓库、库存和团队，而是一个可索引的网站、一套能追到收入的数据库，以及一份能被真实数据修正的细分市场假设。先做流量，再做产品；先验证需求，再投入资金；先整合资源，再建立品牌。
 
-**下一篇**：`01-阶段一-选品与建站.md`——把 Day 1–7 的选品评分、首版页面和技术栈落地。
+**下一篇**：`01-stage1-product-selection-and-site.md`——把 Day 1–7 的选品评分、首版页面和技术栈落地。

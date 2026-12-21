@@ -332,12 +332,14 @@ flowchart TD
 
 到这里，一套一人公司全球化电商行动教程已经形成完整闭环：
 
-1. `00-总纲-路线阶段门与第一批成果快照.md`：路线、阶段门、总表与成果图；
-2. `01-阶段一-选品与建站.md`：选一个可验证细分市场，把网站和数据链路搭起来；
-3. `02-阶段二-内容系统与联盟验证.md`：让关键词、页面、曝光与商业点击连起来；
-4. `03-阶段三-供应链与利润模型.md`：用样品与完整成本验证供货；
-5. `04-阶段四-B2B询盘承接.md`：把企业访客变成可分级、可追踪的询盘；
-6. `05-阶段五-外贸合作与模式选择.md`：把真实机会变成责任清楚的一次履约；
-7. `06-通用篇-数据体系与周运营SOP.md`：用同一套数据与周节奏贯穿全程。
+1. `00-overview-roadmap-stage-gates.md`：路线、阶段门、总表与成果图；
+2. `01-stage1-product-selection-and-site.md`：选一个可验证细分市场，把网站和数据链路搭起来；
+3. `02-stage2-content-system-and-affiliate-validation.md`：让关键词、页面、曝光与商业点击连起来；
+4. `03-stage3-supply-chain-and-profit-model.md`：用样品与完整成本验证供货；
+5. `04-stage4-b2b-inquiry-handling.md`：把企业访客变成可分级、可追踪的询盘；
+6. `05-stage5-trade-cooperation-and-model-choice.md`：把真实机会变成责任清楚的一次履约；
+7. `06-data-system-and-weekly-ops-sop.md`：用同一套数据与周节奏贯穿全程；
+8. `07-payments-withdrawals-and-fx-compliance.md`：让每一笔回款有真实交易背景、一致主体、可核验凭证；
+9. `08-tax-and-overseas-affiliate-platforms.md`：让每一类税有责任人，让每一笔联盟收入选对平台。
 
 先做流量，再做产品；先验证需求，再投入资金；先整合资源，再建立品牌。
