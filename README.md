@@ -23,6 +23,24 @@
 
 ---
 
+## 💬 交流与答疑 / Contact
+
+<div align="center">
+
+<img src="images/wechat-qrcode.png" alt="微信二维码 / WeChat QR" width="240"/>
+
+**扫码添加微信，添加时请备注来意：「跨境独立站」「SEO」或「GEO」**
+
+**Scan to add on WeChat. When adding, state your purpose: "cross-border site", "SEO", or "GEO"**
+
+不备注可能无法通过验证；通过后可交流选品、建站、联盟、外贸落地，以及站点收录与 AI 引用改造评估。
+
+Adding without a note may not be accepted; once connected we can talk product selection, site building, affiliate, cross-border trade, plus indexing and AI citation transformation.
+
+</div>
+
+---
+
 ## 📁 仓库结构 / Repository Structure
 
 ```
@@ -89,24 +107,6 @@ Beyond the tutorials, I also provide **SEO × GEO site transformation** services
 </div>
 
 👉 **完整案例：12 张后台原图 + SEO 七步 / GEO 五步法** / Full case data: **[中文 services](zh/services.md) · [English services](en/services.md)**
-
----
-
-## 💬 交流与答疑 / Contact
-
-<div align="center">
-
-<img src="images/wechat-qrcode.png" alt="微信二维码 / WeChat QR" width="240"/>
-
-**扫码添加微信，添加时请备注来意：「跨境独立站」「SEO」或「GEO」**
-
-**Scan to add on WeChat. When adding, state your purpose: "cross-border site", "SEO", or "GEO"**
-
-不备注可能无法通过验证；通过后可交流选品、建站、联盟、外贸落地，以及站点收录与 AI 引用改造评估。
-
-Adding without a note may not be accepted; once connected we can talk product selection, site building, affiliate, cross-border trade, plus indexing and AI citation transformation.
-
-</div>
 
 ---
 
