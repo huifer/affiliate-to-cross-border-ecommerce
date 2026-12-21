@@ -150,11 +150,27 @@ Frequency is capacity planning, not a hard quota. If verification or internal li
 
 The diagnostic order must run left to right: fix upstream data and technical issues first, then content and commercial handling, and only then discuss products and attribution. With multiple symptoms at once, handle the most upstream bottleneck first — otherwise later fixes cannot be attributed.
 
-### 3.2 The red/yellow/green lights for redesigns and page additions
+### 3.2 The change traffic lights: grade actions by risk
 
-Symptom diagnosis answers "what to change"; the traffic lights answer "how big an action, at what pace." The same action carries different risk on different sites — the table below is a general grading for content sites and standalone stores (illustrative, not official rules). Even green-light items need a change log, or problems cannot be attributed.
+Symptom diagnosis answers "what to change"; the traffic lights answer "how big an action, at what pace." The same action carries different risk on different sites — the tables below are a general grading for content sites and standalone stores (illustrative, not official rules). Even green-light items need a change log, or problems cannot be attributed. One principle runs through all four tables: after a yellow action, wait 2–4 weeks of data before the next batch; red does not mean "never do it" — it means "not as a single overnight action."
 
-**Table 2-5A　Redesign traffic lights**
+**Table 2-5A　Body-content traffic lights**
+
+| Light | Action | Pace requirement |
+|---|---|---|
+| 🟢 Go | Fix typos, repair dead links, add real data, refresh outdated info | Ship normally; only touch the update date when content actually changed; keep a change log |
+| 🟡 Caution | Major rewrites of core landing-page copy, retargeting the goal keyword | Change one variable at a time; wait 2–4 weeks of GSC data |
+| 🔴 Stop | Changing nothing yet bumping publish dates daily or lastmod site-wide | Do not; this fakes freshness to search engines and damages trust across the whole site |
+
+**Table 2-5B　Title traffic lights**
+
+| Light | Action | Pace requirement |
+|---|---|---|
+| 🟢 Go | Fix duplicate titles, fix clearly broken titles | Ship normally; duplicate titles are defect repair, not an optimization attempt |
+| 🟡 Caution | GSC shows high impressions with low clicks — targeted CTR optimization | Locate by the Table 2-5 symptoms, then change batch by batch; wait 2–4 weeks |
+| 🔴 Stop | Rewriting titles three times a week to get lucky; force-stuffing years for freshness | Do not; titles are the attribution unit — after frequent changes the data cannot tell which version worked |
+
+**Table 2-5C　Redesign traffic lights**
 
 | Light | Action | Pace requirement |
 |---|---|---|
@@ -162,7 +178,7 @@ Symptom diagnosis answers "what to change"; the traffic lights answer "how big a
 | 🟡 Caution | Swapping templates section by section, adjusting internal-link structure | Batch and stage; wait 2–4 weeks of data before the next batch |
 | 🔴 Stop | A whole-site overnight redesign that also changes URLs without 301s | Do not; when URLs must change, roll 301s batch by batch and monitor indexing |
 
-**Table 2-5B　Page-addition traffic lights**
+**Table 2-5D　Page-addition traffic lights**
 
 | Light | Action | Pace requirement |
 |---|---|---|
@@ -170,7 +186,7 @@ Symptom diagnosis answers "what to change"; the traffic lights answer "how big a
 | 🟡 Caution | Programmatic SEO (pSEO) released in batches | Let the indexing rate decide the next batch; if it keeps falling, stop and fix quality |
 | 🔴 Stop | Flooding a new site with hundreds of homogeneous AI articles overnight | Do not; this is exactly the scaled content abuse red line, and it fails this part's Table 2-3 quality gate |
 
-How to read it: red does not mean "never do it" — it means "not as a single overnight action." Splitting a redesign into staged sections, pSEO into batches, and URL changes with 301s all convert red actions into yellow-green pace. If GSC data goes wrong during staging (impressions drop, mass de-indexing), roll back to the previous batch first, then diagnose with Table 2-5 — do not stack new actions on top.
+How to read it: all yellow actions across the four tables share one staging rule — do them in batches, wait 2–4 weeks of data, then the next batch. If GSC data goes wrong during staging (impressions drop, mass de-indexing), roll back to the previous batch first, then diagnose with Table 2-5 — do not stack new actions on top. If a red action truly must happen (e.g., URL changes), split it into small batches with a rollback path (e.g., 301s), converting it into yellow-green pace.
 
 ---
 
